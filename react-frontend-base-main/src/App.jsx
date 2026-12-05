@@ -1,3 +1,5 @@
+import PaquetesPage from './pages/PaquetesPage';
+import ReservasPage from './pages/ReservasPage';
 import { Container } from 'react-bootstrap';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import NavbarApp from './components/NavbarApp';
@@ -14,9 +16,8 @@ export default function App() {
           <Route path="/" element={<InicioPage />} />
           <Route path="/destinos" element={<DestinosPage />} />
           <Route path="/clientes" element={<ClientesPage />} />
-          {/* Vistas de Jugador 3 (CU-03 y CU-04):
           <Route path="/paquetes" element={<PaquetesPage />} />
-          <Route path="/reservas" element={<ReservasPage />} /> */}
+          <Route path="/reservas" element={<ReservasPage />} />
         </Routes>
       </Container>
     </BrowserRouter>
